@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>My Personal Blog</h1>
+    <p>Share your thoughts and stories.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="new-post-heading">
+      <h2 id="new-post-heading">Write a New Post</h2>
+
+      <form id="post-form">
+        <label for="post-title">Title</label>
+        <input id="post-title" name="title" type="text" required>
+
+        <label for="post-author">Your name</label>
+        <input id="post-author" name="author" type="text" required>
+
+        <label for="post-content">Your post</label>
+        <textarea id="post-content" name="content" rows="6" required></textarea>
+
+        <button type="submit">Publish Post</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="posts-heading">
+      <h2 id="posts-heading">Recent Posts</h2>
+      <div id="posts-container" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>
