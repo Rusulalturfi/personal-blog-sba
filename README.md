@@ -1,23 +1,25 @@
 # My Personal Blog
 
-I made this project to practice using the DOM with JavaScript. It lets me write a post, see it on the page, and delete it.
+I made a simple blog to practice using JavaScript and the DOM. I can write a post, change it later, or delete it.
 
 ## Features
 
-- I can write a post with a title, my name, and a message.
-- I can delete a post when I don’t want it anymore.
-- My posts stay saved if I refresh the page.
-- If I delete all my posts, the page shows a message that there are no posts yet.
+- Add a post with a title, a name, and a message.
+- Edit or delete an existing post.
+- Show a message under each required field that is empty.
+- Keep posts and edits saved after refreshing the page.
+- Show a message when there are no posts.
 
-## What I used
+## How to Run
 
-- HTML
-- CSS
-- JavaScript
-- localStorage
+Open `index.html` in a browser. I used Live Server in VS Code to test it.
 
-## What I learned
+## What I Learned
 
-I learned how to get information from a form and use it to make a post on the page. I also learned how to save posts in the browser so they are still there after I refresh the page. When I delete a post, the page updates and shows me when there are no posts left.
+At first, my blog could only add and delete posts. The hardest part for me was figuring out how to use the same form to add a post and edit one. I used the post’s ID to keep track of which post I was changing. To test it, I opened my “My Coding Journey” post, fixed the first sentence, and checked that the changed text showed up in the same post.
 
-At first, I had to follow the steps carefully, but seeing my post appear on the page helped me understand how JavaScript works with the DOM.
+I also clicked Publish Post with the form empty to check that each field showed an error message. When I deleted my last post, the page showed a message saying there were no posts left.
+
+## Known Limitations
+
+Posts are saved with `localStorage`, so I can see them again in the same browser. They won’t show up on another device.

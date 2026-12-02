@@ -64,3 +64,29 @@ button {
 button:hover {
   background: #24465b;
 }
+
+/* Space between the date, Edit, and Delete. */
+.edit-button,
+.delete-button {
+  margin-inline-start: 8px;
+}
+
+.delete-button {
+  background-color: #b42318;
+}
+
+.delete-button:hover {
+  background-color: #912018;
+}
+
+/* Highlight fields that need correction. */
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #b42318;
+}
+
+/* Keep longer posts readable. */
+#posts-container article p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
